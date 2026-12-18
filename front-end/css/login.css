@@ -1,0 +1,804 @@
+/* ==========================================
+   Bike Rental Login Page
+   Professional CSS
+========================================== */
+
+/* Google Font */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/* ==========================================
+   Reset
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+
+  min-height: 100vh;
+
+  overflow-x: hidden;
+
+  overflow-y: auto;
+
+  position: relative;
+
+  background: linear-gradient(-45deg, #0f172a, #1d4ed8, #2563eb, #38bdf8);
+
+  background-size: 400% 400%;
+
+  animation: gradientMove 15s ease infinite;
+}
+
+/* ==========================================
+   Gradient Animation
+========================================== */
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ==========================================
+   Animated Background
+========================================== */
+
+.background {
+  position: absolute;
+
+  width: 100%;
+
+  height: 100%;
+
+  overflow: hidden;
+
+  z-index: -1;
+}
+
+.circle {
+  position: absolute;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(20px);
+
+  -webkit-backdrop-filter: blur(20px);
+
+  animation: float 10s infinite ease-in-out;
+}
+
+.one {
+  width: 240px;
+
+  height: 240px;
+
+  left: -80px;
+
+  top: -80px;
+}
+
+.two {
+  width: 320px;
+
+  height: 320px;
+
+  right: -120px;
+
+  bottom: -120px;
+
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-30px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.container {
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* ==========================================
+   Login Card
+========================================== */
+
+.login-card {
+  width: 100%;
+
+  max-width: 430px;
+
+  padding: 40px;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  border-radius: 25px;
+
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+
+  color: white;
+
+  animation: fadeUp 0.8s ease;
+}
+
+/* ==========================================
+   Fade Animation
+========================================== */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   Logo
+========================================== */
+
+.logo {
+  width: 90px;
+
+  height: 90px;
+
+  margin: auto;
+
+  margin-bottom: 20px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  border-radius: 50%;
+
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+
+  box-shadow: 0 12px 25px rgba(245, 158, 11, 0.4);
+
+  animation: logoFloat 4s infinite;
+}
+
+.logo i {
+  font-size: 42px;
+
+  color: #0f172a;
+}
+
+@keyframes logoFloat {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.login-card h2 {
+  text-align: center;
+
+  font-size: 32px;
+
+  font-weight: 700;
+
+  margin-bottom: 10px;
+}
+
+.login-card p {
+  text-align: center;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  margin-bottom: 30px;
+
+  font-size: 15px;
+}
+
+/* ==========================================
+   Labels
+========================================== */
+
+.form-label {
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+/* ==========================================
+   Input Group
+========================================== */
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group-text {
+  background: rgba(255, 255, 255, 0.15);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  border-right: none;
+
+  color: #ffffff;
+
+  width: 50px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+/* ==========================================
+   Input Field
+========================================== */
+
+.form-control {
+  height: 52px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  color: #ffffff;
+
+  font-size: 15px;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.form-control:focus {
+  background: rgba(255, 255, 255, 0.18);
+
+  color: #ffffff;
+
+  border-color: #60a5fa;
+
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.4);
+}
+
+/* ==========================================
+   Password Eye Button
+========================================== */
+
+#togglePassword {
+  background: rgba(255, 255, 255, 0.15);
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  border-left: none;
+
+  color: #ffffff;
+}
+
+#togglePassword:hover {
+  background: #2563eb;
+
+  color: #ffffff;
+}
+
+/* ==========================================
+   Remember Me
+========================================== */
+
+.options {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  margin-bottom: 25px;
+
+  color: #ffffff;
+
+  font-size: 14px;
+}
+
+.options label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  cursor: pointer;
+}
+
+.options input[type="checkbox"] {
+  accent-color: #f59e0b;
+}
+
+.options a {
+  color: #facc15;
+
+  text-decoration: none;
+
+  transition: 0.3s;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   Login Button
+========================================== */
+
+.login-btn {
+  width: 100%;
+
+  height: 52px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+
+  color: #111827;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.35s;
+}
+
+.login-btn:hover {
+  transform: translateY(-4px);
+
+  box-shadow: 0 15px 35px rgba(245, 158, 11, 0.45);
+}
+
+/* ==========================================
+   Divider
+========================================== */
+
+.divider {
+  display: flex;
+
+  align-items: center;
+
+  margin: 30px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+
+  flex: 1;
+
+  height: 1px;
+
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.divider span {
+  color: #ffffff;
+
+  padding: 0 15px;
+
+  font-size: 14px;
+}
+
+/* ==========================================
+   Social Login
+========================================== */
+
+.social-login {
+  display: flex;
+
+  gap: 15px;
+}
+
+.social-login button {
+  height: 48px;
+  font-size: 15px;
+}
+
+.google {
+  background: #ffffff;
+
+  color: #333333;
+}
+
+.facebook {
+  background: #1877f2;
+
+  color: #ffffff;
+}
+
+.google:hover {
+  background: #f3f4f6;
+
+  transform: translateY(-3px);
+}
+
+.facebook:hover {
+  background: #166fe5;
+
+  transform: translateY(-3px);
+}
+
+/* ==========================================
+   Register Link
+========================================== */
+
+.register {
+  margin-top: 25px;
+
+  text-align: center;
+
+  color: #ffffff;
+}
+
+.register a {
+  color: #facc15;
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+.register a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================
+   Hover Effects
+========================================== */
+
+.login-card {
+  transition: 0.4s;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+
+.input-group {
+  transition: 0.3s;
+}
+
+.input-group:hover {
+  transform: scale(1.01);
+}
+
+/* ==========================================
+   Input Animation
+========================================== */
+
+.form-control {
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  transform: scale(1.01);
+}
+
+/* ==========================================
+   Button Animation
+========================================== */
+
+.login-btn {
+  overflow: hidden;
+
+  position: relative;
+}
+
+.login-btn::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+
+  left: -100%;
+
+  width: 100%;
+
+  height: 100%;
+
+  background: rgba(255, 255, 255, 0.3);
+
+  transition: 0.6s;
+}
+
+.login-btn:hover::before {
+  left: 100%;
+}
+
+/* ==========================================
+   Logo Animation
+========================================== */
+
+.logo {
+  animation: logoBounce 4s infinite;
+}
+
+@keyframes logoBounce {
+  0% {
+    transform: translateY(0);
+  }
+
+  25% {
+    transform: translateY(-10px);
+  }
+
+  50% {
+    transform: translateY(0);
+  }
+
+  75% {
+    transform: translateY(-5px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ==========================================
+   Card Fade Animation
+========================================== */
+
+.login-card {
+  animation: fadeUp 0.8s ease;
+}
+
+/* ==========================================
+   Input Slide Animation
+========================================== */
+
+.form-control {
+  animation: slideLeft 0.6s ease;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+
+    transform: translateX(-20px);
+  }
+
+  to {
+    opacity: 1;
+
+    transform: translateX(0);
+  }
+}
+
+/* ==========================================
+   Divider Animation
+========================================== */
+
+.divider {
+  animation: dividerFade 2s infinite;
+}
+
+@keyframes dividerFade {
+  0% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.5;
+  }
+}
+
+/* ==========================================
+   Link Hover
+========================================== */
+
+.options a,
+.register a {
+  transition: 0.3s;
+}
+
+.options a:hover,
+.register a:hover {
+  color: #60a5fa;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 768px) {
+  .login-card {
+    max-width: 100%;
+
+    padding: 30px;
+  }
+
+  .logo {
+    width: 75px;
+
+    height: 75px;
+  }
+
+  .logo i {
+    font-size: 34px;
+  }
+
+  .login-card h2 {
+    font-size: 28px;
+  }
+
+  .social-login {
+    flex-direction: column;
+  }
+
+  .options {
+    flex-direction: column;
+
+    gap: 15px;
+
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px;
+  }
+
+  .login-card {
+    padding: 25px;
+
+    border-radius: 20px;
+  }
+
+  .login-card p {
+    font-size: 14px;
+  }
+}
+
+/* ==========================================
+   Optional Dark Theme
+========================================== */
+
+.dark-mode {
+  background: #0f172a;
+
+  color: white;
+}
+
+.dark-mode .login-card {
+  background: rgba(15, 23, 42, 0.9);
+}
+
+.dark-mode .form-control {
+  background: #1e293b;
+
+  border: 1px solid #334155;
+
+  color: white;
+}
+
+.dark-mode .input-group-text {
+  background: #334155;
+
+  color: white;
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2563eb;
+
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1d4ed8;
+}
+
+/* ==========================================
+   Selection
+========================================== */
+
+::selection {
+  background: #2563eb;
+
+  color: white;
+}
+
+/* ==========================================
+   Smooth Transition
+========================================== */
+
+* {
+  transition:
+    background-color 0.3s,
+    color 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s,
+    transform 0.3s;
+}

@@ -1,0 +1,1327 @@
+/* ==========================================
+   RideEase Bike Rental
+   booking.css - Part 1
+========================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   CSS Variables
+========================================== */
+
+:root{
+
+    --primary:#2563EB;
+    --secondary:#1D4ED8;
+    --accent:#F59E0B;
+    --success:#22C55E;
+    --danger:#EF4444;
+
+    --dark:#0F172A;
+    --light:#F8FAFC;
+    --white:#FFFFFF;
+    --gray:#64748B;
+
+    --border:#E2E8F0;
+
+}
+
+/* ==========================================
+   Reset
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+.section-padding{
+
+    padding:100px 0;
+
+}
+
+/* ==========================================
+   Navbar
+========================================== */
+
+.navbar{
+
+    background:rgba(15,23,42,.88);
+
+    backdrop-filter:blur(12px);
+
+    transition:.35s;
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    color:white!important;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.navbar-brand i{
+
+    color:var(--accent);
+
+    margin-right:8px;
+
+}
+
+.nav-link{
+
+    color:white!important;
+
+    margin-left:20px;
+
+    position:relative;
+
+    font-weight:500;
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--accent);
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after,
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+.nav-link:hover{
+
+    color:var(--accent)!important;
+
+}
+
+.login-btn{
+
+    margin-left:25px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+
+    color:#111827;
+
+    font-weight:600;
+
+    padding:10px 28px;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 15px 30px rgba(245,158,11,.35);
+
+}
+
+/* ==========================================
+   Page Banner
+========================================== */
+
+.page-banner{
+
+    position:relative;
+
+    height:55vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+
+    background:
+
+    linear-gradient(rgba(15,23,42,.75),
+    rgba(15,23,42,.75)),
+
+    url("/images/bikes/royalenfieldclassic350.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+.page-banner h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.page-banner p{
+
+    font-size:18px;
+
+    color:#CBD5E1;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.breadcrumb{
+
+    margin-top:25px;
+
+}
+
+.breadcrumb a{
+
+    color:var(--accent);
+
+}
+
+.breadcrumb-item.active{
+
+    color:white;
+
+}
+
+/* ==========================================
+   Section Title
+========================================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    color:var(--accent);
+
+    text-transform:uppercase;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+}
+
+.section-title h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin:15px 0;
+
+}
+
+.section-title p{
+
+    color:var(--gray);
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   Selected Bike
+========================================== */
+
+.selected-bike{
+
+    background:#FFFFFF;
+
+}
+
+.bike-details-card{
+
+    background:#FFFFFF;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.bike-details-card h2{
+
+    font-size:38px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.bike-category{
+
+    color:var(--gray);
+
+    margin-bottom:25px;
+
+    font-size:17px;
+
+}
+
+.bike-specs{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-bottom:30px;
+
+}
+
+.bike-specs span{
+
+    background:#F8FAFC;
+
+    border:1px solid var(--border);
+
+    border-radius:10px;
+
+    padding:10px 18px;
+
+    font-size:14px;
+
+}
+
+.bike-specs i{
+
+    color:var(--primary);
+
+    margin-right:6px;
+
+}
+
+.price-box{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:30px 0;
+
+}
+
+.price-box h3{
+
+    color:var(--primary);
+
+    font-size:36px;
+
+    font-weight:700;
+
+}
+
+.price-box small{
+
+    font-size:16px;
+
+    color:var(--gray);
+
+}
+
+.available{
+
+    background:var(--success);
+
+    color:white;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.selected-bike img{
+
+    border-radius:20px;
+
+    transition:.5s;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.18);
+
+}
+
+.selected-bike img:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* ==========================================
+   Booking Form Section
+========================================== */
+
+.booking-form{
+
+    background:#F8FAFC;
+
+}
+
+/* ==========================================
+   Booking Card
+========================================== */
+
+.booking-card{
+
+    background:#FFFFFF;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+    transition:.35s;
+
+}
+
+.booking-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.15);
+
+}
+
+.booking-card h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+    color:var(--dark);
+
+}
+
+.booking-card h4 i{
+
+    color:var(--primary);
+
+    margin-right:10px;
+
+}
+
+/* ==========================================
+   Labels
+========================================== */
+
+.form-label{
+
+    font-weight:600;
+
+    color:var(--dark);
+
+    margin-bottom:8px;
+
+}
+
+/* ==========================================
+   Inputs
+========================================== */
+
+.form-control,
+.form-select{
+
+    height:55px;
+
+    border:1px solid var(--border);
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    background:#FFFFFF;
+
+}
+
+.form-control:focus,
+.form-select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 12px rgba(37,99,235,.18);
+
+}
+
+/* ==========================================
+   Textarea
+========================================== */
+
+textarea.form-control{
+
+    height:auto;
+
+    min-height:140px;
+
+    resize:vertical;
+
+    padding-top:15px;
+
+}
+
+/* ==========================================
+   Placeholder
+========================================== */
+
+.form-control::placeholder{
+
+    color:#94A3B8;
+
+}
+
+/* ==========================================
+   Date & Time Fields
+========================================== */
+
+input[type="date"],
+input[type="time"]{
+
+    cursor:pointer;
+
+}
+
+/* ==========================================
+   Booking Card Animation
+========================================== */
+
+.booking-card{
+
+    animation:slideUp .8s ease;
+
+}
+
+@keyframes slideUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+
+/* ==========================================
+   Input Hover
+========================================== */
+
+.form-control:hover,
+.form-select:hover{
+
+    border-color:var(--primary);
+
+}
+
+/* ==========================================
+   Required Field Indicator
+========================================== */
+
+.form-label::after{
+
+    content:" *";
+
+    color:var(--danger);
+
+    font-weight:700;
+
+}
+
+/* ==========================================
+   Booking Summary
+========================================== */
+
+.booking-summary{
+
+    background:#ffffff;
+
+}
+
+.summary-card,
+.payment-card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+    transition:.35s;
+
+}
+
+.summary-card:hover,
+.payment-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.15);
+
+}
+
+.summary-card h3,
+.payment-card h3{
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.summary-card h3 i,
+.payment-card h3 i{
+
+    color:var(--primary);
+
+    margin-right:10px;
+
+}
+
+/* ==========================================
+   Summary Items
+========================================== */
+
+.summary-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.summary-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.summary-item span{
+
+    color:var(--gray);
+
+}
+
+.summary-item strong{
+
+    color:var(--dark);
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Payment Rows
+========================================== */
+
+.payment-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 0;
+
+    color:var(--dark);
+
+}
+
+.payment-row span:first-child{
+
+    color:var(--gray);
+
+}
+
+.payment-row.total{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    color:var(--primary);
+
+}
+
+.payment-row.total span{
+
+    color:var(--primary);
+
+}
+
+/* ==========================================
+   Terms & Conditions
+========================================== */
+
+.terms-card{
+
+    background:#F8FAFC;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.terms-card h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+}
+
+.terms-card h4 i{
+
+    color:var(--success);
+
+    margin-right:10px;
+
+}
+
+.form-check{
+
+    background:#ffffff;
+
+    border-radius:12px;
+
+    padding:18px 20px;
+
+    border:1px solid var(--border);
+
+}
+
+.form-check-input{
+
+    width:22px;
+
+    height:22px;
+
+    cursor:pointer;
+
+}
+
+.form-check-label{
+
+    margin-left:10px;
+
+    line-height:1.8;
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   Confirm Button
+========================================== */
+
+.confirm-btn{
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+
+    color:#111827;
+
+    transition:.35s;
+
+}
+
+.confirm-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 15px 30px rgba(245,158,11,.35);
+
+}
+
+.confirm-btn i{
+
+    margin-right:10px;
+
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+.summary-card,
+.payment-card,
+.terms-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Contact Banner
+========================================== */
+
+.contact-banner{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#FFFFFF;
+
+    padding:80px 0;
+
+}
+
+.contact-banner span{
+
+    display:inline-block;
+
+    color:#FBBF24;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+    margin-bottom:15px;
+
+}
+
+.contact-banner h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.contact-banner p{
+
+    color:#E2E8F0;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+.contact-banner .btn{
+    border:none;
+    padding:15px 35px;
+}
+
+
+/* ==========================================
+   Footer
+========================================== */
+
+.footer{
+
+    background:#0F172A;
+
+    color:#FFFFFF;
+
+    padding:80px 0 30px;
+
+}
+
+.footer h3,
+.footer h5{
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.footer h3 i{
+
+    color:#F59E0B;
+
+    margin-right:8px;
+
+}
+
+.footer p{
+
+    color:#CBD5E1;
+
+    line-height:1.8;
+
+}
+
+.footer ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    color:#CBD5E1;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:#F59E0B;
+
+    padding-left:6px;
+
+}
+
+.footer hr{
+
+    border-color:rgba(255,255,255,.15);
+
+    margin:40px 0 20px;
+
+}
+
+/* ==========================================
+   Social Icons
+========================================== */
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#1E293B;
+
+    color:#FFFFFF;
+
+    transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+    background:#F59E0B;
+
+    color:#111827;
+
+    transform:translateY(-5px);
+
+}
+
+/* ==========================================
+   Back To Top
+========================================== */
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+    font-size:22px;
+
+    display:none;
+
+    cursor:pointer;
+
+    z-index:999;
+
+    transition:.35s;
+
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+
+}
+
+#topBtn:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:992px){
+
+.page-banner{
+
+    height:45vh;
+
+}
+
+.page-banner h1{
+
+    font-size:46px;
+
+}
+
+.bike-details-card{
+
+    margin-top:35px;
+
+}
+
+.contact-banner{
+
+    text-align:center;
+
+}
+
+.contact-banner .btn{
+
+    margin-top:25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.section-padding{
+
+    padding:70px 0;
+
+}
+
+.page-banner{
+
+    height:40vh;
+
+}
+
+.page-banner h1{
+
+    font-size:34px;
+
+}
+
+.bike-specs{
+
+    flex-direction:column;
+
+}
+
+.price-box{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+}
+
+.summary-item,
+.payment-row{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:8px;
+
+}
+
+.booking-card,
+.summary-card,
+.payment-card{
+
+    margin-bottom:25px;
+
+}
+
+.footer{
+
+    text-align:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.page-banner h1{
+
+    font-size:28px;
+
+}
+
+.section-title h2{
+
+    font-size:30px;
+
+}
+
+.confirm-btn{
+
+    width:100%;
+
+}
+
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#E2E8F0;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1D4ED8;
+
+}
+
+/* ==========================================
+   Text Selection
+========================================== */
+
+::selection{
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+}
+
+/* ==========================================
+   Fade Animation
+========================================== */
+
+.fade-in{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+    opacity:0;
+
+    transform:translateY(25px);
+
+}
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+}

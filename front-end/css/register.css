@@ -1,0 +1,1007 @@
+/* ==========================================
+   Bike Rental Registration Page
+   Professional CSS
+========================================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+    background:linear-gradient(-45deg,
+    #0f172a,
+    #1d4ed8,
+    #2563eb,
+    #38bdf8);
+
+    background-size:400% 400%;
+
+    animation:gradientMove 15s ease infinite;
+
+}
+
+/* ==========================================
+   Animated Gradient
+========================================== */
+
+@keyframes gradientMove{
+
+0%{
+
+background-position:0% 50%;
+
+}
+
+50%{
+
+background-position:100% 50%;
+
+}
+
+100%{
+
+background-position:0% 50%;
+
+}
+
+}
+
+/* ==========================================
+   Background
+========================================== */
+
+.background{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+overflow:hidden;
+
+z-index:-1;
+
+}
+
+/* Floating Circles */
+
+.circle{
+
+position:absolute;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.12);
+
+backdrop-filter:blur(15px);
+
+animation:float 10s infinite ease-in-out;
+
+}
+
+.circle1{
+
+width:220px;
+
+height:220px;
+
+left:-80px;
+
+top:-80px;
+
+}
+
+.circle2{
+
+width:300px;
+
+height:300px;
+
+right:-120px;
+
+bottom:-120px;
+
+animation-delay:2s;
+
+}
+
+.circle3{
+
+width:170px;
+
+height:170px;
+
+top:50%;
+
+left:8%;
+
+animation-delay:4s;
+
+}
+
+@keyframes float{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-25px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+/* ==========================================
+   Container
+========================================== */
+
+.container{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:40px;
+
+}
+
+/* ==========================================
+   Register Card
+========================================== */
+
+.register-card{
+
+width:520px;
+
+padding:40px;
+
+border-radius:25px;
+
+background:rgba(255,255,255,.15);
+
+backdrop-filter:blur(18px);
+
+-webkit-backdrop-filter:blur(18px);
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:0 20px 45px rgba(0,0,0,.25);
+
+color:white;
+
+}
+
+/* ==========================================
+   Logo
+========================================== */
+
+.logo{
+
+width:90px;
+
+height:90px;
+
+margin:auto;
+
+margin-bottom:20px;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:linear-gradient(135deg,#f59e0b,#fbbf24);
+
+box-shadow:0 12px 25px rgba(245,158,11,.4);
+
+}
+
+.logo i{
+
+font-size:42px;
+
+color:#0f172a;
+
+}
+
+/* ==========================================
+   Heading
+========================================== */
+
+.register-card h2{
+
+font-size:34px;
+
+font-weight:700;
+
+text-align:center;
+
+margin-bottom:8px;
+
+}
+
+.subtitle{
+
+text-align:center;
+
+font-size:15px;
+
+color:rgba(255,255,255,.9);
+
+margin-bottom:30px;
+
+}
+
+/* ==========================================
+   Form Controls
+========================================== */
+
+.form-label{
+    color:#ffffff;
+    font-weight:500;
+    margin-bottom:8px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+.input-group-text{
+    background:rgba(255,255,255,.15);
+    color:#ffffff;
+    border:1px solid rgba(255,255,255,.2);
+    border-right:none;
+}
+
+.form-control{
+    height:50px;
+    background:rgba(255,255,255,.12);
+    border:1px solid rgba(255,255,255,.2);
+    color:#ffffff;
+}
+
+.form-control::placeholder{
+    color:rgba(255,255,255,.75);
+}
+
+.form-control:focus{
+    background:rgba(255,255,255,.18);
+    color:#ffffff;
+    outline:none;
+}
+
+textarea.form-control{
+    height:100px;
+    resize:none;
+    padding-top:12px;
+}
+
+/* ==========================================
+   Password Buttons
+========================================== */
+
+#togglePassword,
+#toggleConfirmPassword{
+
+    background:rgba(255,255,255,.15);
+
+    color:#ffffff;
+
+    border:1px solid rgba(255,255,255,.2);
+
+    border-left:none;
+
+}
+
+#togglePassword:hover,
+#toggleConfirmPassword:hover{
+
+    background:#2563eb;
+
+}
+
+/* ==========================================
+   Password Strength
+========================================== */
+
+.strength{
+
+    margin-top:10px;
+
+}
+
+.progress{
+
+    height:8px;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.2);
+
+}
+
+.progress-bar{
+
+    width:0%;
+
+    transition:.4s;
+
+    background:#ef4444;
+
+}
+
+#strengthText{
+
+    display:block;
+
+    margin-top:8px;
+
+    color:#ffffff;
+
+    font-size:13px;
+
+}
+
+/* ==========================================
+   Terms
+========================================== */
+
+.form-check{
+
+    color:white;
+
+    margin-top:15px;
+
+}
+
+.form-check-input{
+
+    cursor:pointer;
+
+}
+
+.form-check a{
+
+    color:#facc15;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Register Button
+========================================== */
+
+.register-btn{
+
+    width:100%;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#f59e0b,#fbbf24);
+
+    color:#111827;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+}
+
+/* ==========================================
+   Divider
+========================================== */
+
+.divider{
+
+    display:flex;
+
+    align-items:center;
+
+    margin:30px 0;
+
+}
+
+.divider::before,
+.divider::after{
+
+    content:"";
+
+    flex:1;
+
+    height:1px;
+
+    background:rgba(255,255,255,.35);
+
+}
+
+.divider span{
+
+    padding:0 15px;
+
+    color:white;
+
+    font-size:14px;
+
+}
+
+/* ==========================================
+   Social Login
+========================================== */
+
+.social-login{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-login button{
+    height:50px;
+    font-size:16px;
+}
+
+.google{
+
+    background:#ffffff;
+
+    color:#333333;
+
+}
+
+.facebook{
+
+    background:#1877f2;
+
+    color:#ffffff;
+
+}
+
+/* ==========================================
+   Login Link
+========================================== */
+
+.login-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+.login-link a{
+
+    color:#facc15;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Hover Effects
+========================================== */
+
+.register-card:hover{
+    transform:translateY(-5px);
+    transition:0.4s ease;
+    box-shadow:0 25px 60px rgba(0,0,0,.35);
+}
+
+.input-group{
+    transition:.3s;
+}
+
+.input-group:hover{
+    transform:scale(1.01);
+}
+
+.form-control,
+textarea{
+    transition:.3s;
+}
+
+.form-control:focus,
+textarea:focus{
+
+    border-color:#2563eb !important;
+
+    box-shadow:0 0 15px rgba(37,99,235,.35);
+
+}
+
+/* ==========================================
+   Button Hover
+========================================== */
+
+.register-btn{
+
+    transition:.35s;
+
+}
+
+.register-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 30px rgba(245,158,11,.45);
+
+}
+
+.google:hover{
+
+    background:#f3f4f6;
+
+    transform:translateY(-3px);
+
+}
+
+.facebook:hover{
+
+    background:#166fe5;
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   Link Hover
+========================================== */
+
+.login-link a{
+
+    transition:.3s;
+
+}
+
+.login-link a:hover{
+
+    color:#2563eb;
+
+    text-decoration:underline;
+
+}
+
+.form-check a:hover{
+
+    color:#2563eb;
+
+}
+
+/* ==========================================
+   Logo Animation
+========================================== */
+
+.logo{
+
+    animation:logoFloat 4s infinite ease-in-out;
+
+}
+
+@keyframes logoFloat{
+
+0%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+100%{
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   Card Animation
+========================================== */
+
+.register-card{
+
+animation:fadeUp .9s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   Input Animation
+========================================== */
+
+.form-control{
+
+animation:slideIn .6s ease;
+
+}
+
+@keyframes slideIn{
+
+from{
+
+opacity:0;
+
+transform:translateX(-20px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateX(0);
+
+}
+
+}
+
+/* ==========================================
+   Divider Animation
+========================================== */
+
+.divider{
+
+animation:fadeDivider 2s infinite;
+
+}
+
+@keyframes fadeDivider{
+
+0%{
+
+opacity:.4;
+
+}
+
+50%{
+
+opacity:1;
+
+}
+
+100%{
+
+opacity:.4;
+
+}
+
+}
+
+/* ==========================================
+   Loading Effect
+========================================== */
+
+.loading{
+
+pointer-events:none;
+
+opacity:.7;
+
+}
+
+/* ==========================================
+   Success Animation
+========================================== */
+
+.success{
+
+animation:success .5s;
+
+}
+
+@keyframes success{
+
+0%{
+
+transform:scale(.8);
+
+}
+
+50%{
+
+transform:scale(1.1);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ==========================================
+   Error Shake
+========================================== */
+
+.error{
+
+animation:shake .4s;
+
+}
+
+@keyframes shake{
+
+0%,100%{
+
+transform:translateX(0);
+
+}
+
+20%{
+
+transform:translateX(-8px);
+
+}
+
+40%{
+
+transform:translateX(8px);
+
+}
+
+60%{
+
+transform:translateX(-8px);
+
+}
+
+80%{
+
+transform:translateX(8px);
+
+}
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:992px){
+
+.register-card{
+
+width:90%;
+
+padding:35px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+body{
+
+padding:20px;
+
+}
+
+.register-card{
+
+width:100%;
+
+padding:30px;
+
+}
+
+.logo{
+
+width:70px;
+
+height:70px;
+
+}
+
+.logo i{
+
+font-size:32px;
+
+}
+
+.register-btn{
+
+font-size:16px;
+
+}
+
+.social-login{
+
+flex-direction:column;
+
+gap:12px;
+
+}
+
+.google,
+.facebook{
+
+width:100%;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.register-card{
+
+padding:20px;
+
+border-radius:15px;
+
+}
+
+h2{
+
+font-size:26px;
+
+}
+
+.subtitle{
+
+font-size:14px;
+
+}
+
+}
+
+/* ==========================================
+   Optional Dark Theme
+========================================== */
+
+.dark-mode{
+
+background:#0f172a;
+
+color:white;
+
+}
+
+.dark-mode .register-card{
+
+background:rgba(15,23,42,.9);
+
+color:white;
+
+}
+
+.dark-mode .form-control{
+
+background:#1e293b;
+
+color:white;
+
+border:1px solid #334155;
+
+}
+
+.dark-mode .input-group-text{
+
+background:#334155;
+
+color:white;
+
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#2563eb;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#e5e7eb;
+
+}
+
+/* ==========================================
+   Selection
+========================================== */
+
+::selection{
+
+background:#2563eb;
+
+color:white;
+
+}

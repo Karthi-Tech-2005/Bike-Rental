@@ -1,0 +1,1570 @@
+/* ==========================================
+   RideEase Dashboard
+   dashboard.css - Part 1
+========================================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   CSS Variables
+========================================== */
+
+:root{
+
+    --primary:#2563EB;
+    --secondary:#1D4ED8;
+    --success:#22C55E;
+    --warning:#F59E0B;
+    --danger:#EF4444;
+    --info:#06B6D4;
+
+    --dark:#0F172A;
+    --sidebar:#111827;
+    --light:#F8FAFC;
+    --white:#FFFFFF;
+    --gray:#64748B;
+    --border:#E2E8F0;
+
+}
+
+/* ==========================================
+   Reset
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    overflow-x:hidden;
+
+}
+
+/* ==========================================
+   Sidebar
+========================================== */
+
+.sidebar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:270px;
+
+    height:100vh;
+
+    background:var(--sidebar);
+
+    color:white;
+
+    overflow-y:auto;
+
+    transition:.35s;
+
+    z-index:999;
+
+}
+
+.logo{
+
+    padding:28px;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    text-align:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.logo i{
+
+    color:var(--warning);
+
+    margin-right:10px;
+
+}
+
+.sidebar ul{
+
+    list-style:none;
+
+    padding:25px 0;
+
+}
+
+.sidebar ul li{
+
+    margin:10px 15px;
+
+}
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:#CBD5E1;
+
+    text-decoration:none;
+
+    padding:15px 18px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.sidebar ul li a:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.sidebar ul li.active a{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:white;
+
+}
+
+.sidebar ul li i{
+
+    width:22px;
+
+    text-align:center;
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+   Main Content
+========================================== */
+
+.main-content{
+
+    margin-left:270px;
+
+    min-height:100vh;
+
+    transition:.35s;
+
+}
+
+/* ==========================================
+   Topbar
+========================================== */
+
+.topbar{
+
+    background:white;
+
+    padding:18px 30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+    position:sticky;
+
+    top:0;
+
+    z-index:500;
+
+}
+
+.topbar .left{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+#menuToggle{
+
+    border:none;
+
+    background:none;
+
+    font-size:22px;
+
+    color:var(--primary);
+
+    cursor:pointer;
+
+}
+
+.topbar h3{
+
+    font-weight:700;
+
+    margin:0;
+
+}
+
+.topbar .right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+.notification-btn{
+
+    position:relative;
+
+    border:none;
+
+    background:#EEF4FF;
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    color:var(--primary);
+
+    transition:.3s;
+
+}
+
+.notification-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.notification-btn .badge{
+
+    position:absolute;
+
+    top:-5px;
+
+    right:-5px;
+
+}
+
+.profile-img{
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    margin-right:8px;
+
+}
+
+/* ==========================================
+   Welcome Banner
+========================================== */
+
+.welcome-banner{
+
+    margin:30px;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:white;
+
+    overflow:hidden;
+
+    position:relative;
+
+}
+
+.welcome-banner span{
+
+    display:inline-block;
+
+    color:#FCD34D;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+    letter-spacing:1px;
+
+}
+
+.welcome-banner h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.welcome-banner p{
+
+    color:#E2E8F0;
+
+    line-height:1.8;
+
+    max-width:650px;
+
+    margin-bottom:30px;
+
+}
+
+.welcome-banner .btn{
+    border:none;
+    padding:14px 34px;
+}
+
+
+.welcome-banner img{
+
+    max-height:260px;
+
+    animation:floatImage 4s ease-in-out infinite;
+
+}
+
+@keyframes floatImage{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-12px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Dashboard Container
+========================================== */
+
+.container-fluid{
+
+    padding:0 30px 40px;
+
+}
+
+/* ==========================================
+   Statistics Cards
+========================================== */
+
+.dashboard-card{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.18);
+
+}
+
+.card-icon{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:28px;
+
+    flex-shrink:0;
+
+}
+
+.card-content h3{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:5px;
+
+    color:var(--dark);
+
+}
+
+.card-content p{
+
+    color:var(--gray);
+
+    margin:0;
+
+    font-size:15px;
+
+}
+
+/* Bootstrap Background Override */
+
+.bg-primary{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8)!important;
+
+}
+
+.bg-success{
+
+    background:linear-gradient(135deg,#22C55E,#16A34A)!important;
+
+}
+
+.bg-warning{
+
+    background:linear-gradient(135deg,#F59E0B,#FBBF24)!important;
+
+}
+
+.bg-danger{
+
+    background:linear-gradient(135deg,#EF4444,#DC2626)!important;
+
+}
+
+/* ==========================================
+   Profile Card
+========================================== */
+
+.profile-card{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.profile-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.18);
+
+}
+
+.profile-photo{
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid var(--primary);
+
+    margin:0 auto 20px;
+
+}
+
+.profile-card h3{
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.profile-card p{
+
+    color:var(--gray);
+
+}
+
+.profile-info{
+
+    text-align:left;
+
+    margin-top:20px;
+
+}
+
+.profile-info p{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-bottom:15px;
+
+    color:var(--dark);
+
+}
+
+.profile-info i{
+
+    color:var(--primary);
+
+    width:20px;
+
+}
+
+/* ==========================================
+   Quick Actions
+========================================== */
+
+.quick-actions{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.quick-actions h3{
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.action-box{
+
+    display:block;
+
+    background:#F8FAFC;
+
+    border:1px solid var(--border);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    text-align:center;
+
+    color:var(--dark);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.action-box:hover{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#fff;
+
+    transform:translateY(-6px);
+
+    text-decoration:none;
+
+}
+
+.action-box i{
+
+    font-size:40px;
+
+    margin-bottom:18px;
+
+    color:var(--primary);
+
+    transition:.35s;
+
+}
+
+.action-box:hover i{
+
+    color:#FCD34D;
+
+}
+
+.action-box h5{
+
+    font-weight:600;
+
+    margin-bottom:10px;
+
+}
+
+.action-box p{
+
+    margin:0;
+
+    font-size:14px;
+
+}
+
+/* ==========================================
+   Offer Banner
+========================================== */
+
+.offer-banner{
+
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+
+    color:#111827;
+
+    border-radius:22px;
+
+    padding:45px;
+
+    margin-top:15px;
+
+    box-shadow:0 18px 40px rgba(245,158,11,.25);
+
+    overflow:hidden;
+
+}
+
+.offer-banner span{
+
+    display:inline-block;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    margin-bottom:12px;
+
+}
+
+.offer-banner h2{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.offer-banner p{
+
+    max-width:650px;
+
+    line-height:1.8;
+
+    margin-bottom:0;
+
+}
+
+.offer-banner .btn{
+    border:none;
+    padding:14px 32px;
+    background:#111827;
+    color:#fff;
+}
+
+.offer-banner .btn:hover{
+    background:#000;
+    color:#fff;
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+.dashboard-card,
+.profile-card,
+.quick-actions,
+.offer-banner{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Dashboard Table
+========================================== */
+
+.dashboard-table{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.dashboard-table:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+
+}
+
+.table-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:25px;
+
+}
+
+.table-header h3{
+
+    font-size:26px;
+
+    font-weight:700;
+
+}
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table thead{
+
+    background:#F1F5F9;
+
+}
+
+.table thead th{
+
+    padding:18px;
+
+    border:none;
+
+    color:var(--dark);
+
+    font-weight:600;
+
+}
+
+.table tbody td{
+
+    padding:18px;
+
+    vertical-align:middle;
+
+    border-color:#EEF2F7;
+
+}
+
+.table tbody tr{
+
+    transition:.3s;
+
+}
+
+.table tbody tr:hover{
+
+    background:#F8FAFC;
+
+}
+
+/* ==========================================
+   Notification Card
+========================================== */
+
+.notification-card{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.notification-card h3{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+.notification-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.notification-list li{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    padding:18px 0;
+
+    border-bottom:1px solid var(--border);
+
+    color:var(--dark);
+
+    line-height:1.6;
+
+}
+
+.notification-list li:last-child{
+
+    border-bottom:none;
+
+}
+
+.notification-list i{
+
+    font-size:18px;
+
+    margin-top:4px;
+
+}
+
+/* ==========================================
+   Wishlist
+========================================== */
+
+.wishlist-card{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.wishlist-card .card-header{
+
+    background:none;
+
+    border:none;
+
+    padding:0 0 20px;
+
+}
+
+.wishlist-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:18px 0;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.wishlist-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.wishlist-item img{
+
+    width:90px;
+
+    height:70px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+}
+
+.wishlist-item h5{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:5px;
+
+}
+
+.wishlist-item small{
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   Recommended Bikes
+========================================== */
+
+.recommended-card{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.recommended-card .card-header{
+
+    background:none;
+
+    border:none;
+
+    padding:0 0 20px;
+
+}
+
+.recommended-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    padding:18px 0;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.recommended-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.recommended-item img{
+
+    width:90px;
+
+    height:70px;
+
+    border-radius:12px;
+
+    object-fit:cover;
+
+}
+
+.recommended-item h5{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:5px;
+
+}
+
+.recommended-item small{
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   Hover Effects
+========================================== */
+
+.wishlist-item,
+.recommended-item{
+
+    transition:.3s;
+
+}
+
+.wishlist-item:hover,
+.recommended-item:hover{
+
+    transform:translateX(8px);
+
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+.dashboard-table,
+.notification-card,
+.wishlist-card,
+.recommended-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ==========================================
+   SETTINGS CARD
+========================================== */
+
+.settings-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+    transition:.35s;
+
+}
+
+.settings-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+
+}
+
+.settings-card h3{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.setting-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:10px 0;
+
+}
+
+.setting-item h5{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    margin-bottom:4px;
+
+}
+
+.setting-item small{
+
+    color:var(--gray);
+
+}
+
+/* Switch */
+
+.form-switch .form-check-input{
+
+    width:55px;
+
+    height:28px;
+
+    cursor:pointer;
+
+}
+
+.form-switch .form-check-input:checked{
+
+    background-color:var(--primary);
+
+    border-color:var(--primary);
+
+}
+
+/* ==========================================
+   ACTIVITY TIMELINE
+========================================== */
+
+.timeline-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+    transition:.35s;
+
+}
+
+.timeline-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+
+}
+
+.timeline-card h3{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+.timeline{
+
+    position:relative;
+
+    padding-left:25px;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:8px;
+
+    top:0;
+
+    width:3px;
+
+    height:100%;
+
+    background:var(--border);
+
+}
+
+.timeline-item{
+
+    position:relative;
+
+    display:flex;
+
+    gap:18px;
+
+    margin-bottom:30px;
+
+}
+
+.timeline-item:last-child{
+
+    margin-bottom:0;
+
+}
+
+.timeline-item i{
+
+    position:relative;
+
+    z-index:2;
+
+    font-size:18px;
+
+    background:#fff;
+
+}
+
+.timeline-item h6{
+
+    font-weight:600;
+
+    margin-bottom:6px;
+
+}
+
+.timeline-item small{
+
+    color:var(--gray);
+
+    line-height:1.6;
+
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.dashboard-footer{
+
+    margin-top:40px;
+
+    padding:20px 30px;
+
+    background:#fff;
+
+    border-top:1px solid var(--border);
+
+}
+
+.dashboard-footer p{
+
+    margin:0;
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F1F5F9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--secondary);
+
+}
+
+/* ==========================================
+   TEXT SELECTION
+========================================== */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+.sidebar{
+
+    left:-270px;
+
+}
+
+.sidebar.active{
+
+    left:0;
+
+}
+
+.main-content{
+
+    margin-left:0;
+
+}
+
+.topbar{
+
+    padding:18px;
+
+}
+
+.welcome-banner{
+
+    margin:20px;
+
+    padding:35px;
+
+}
+
+.welcome-banner h2{
+
+    font-size:34px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.container-fluid{
+
+    padding:0 15px 30px;
+
+}
+
+.dashboard-card{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.table-header{
+
+    flex-direction:column;
+
+    gap:15px;
+
+    align-items:flex-start;
+
+}
+
+.wishlist-item,
+
+.recommended-item{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+}
+
+.setting-item{
+
+    flex-direction:column;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+}
+
+.timeline-item{
+
+    flex-direction:column;
+
+}
+
+.dashboard-footer{
+
+    text-align:center;
+
+}
+
+}
+
+@media (max-width:576px){
+
+.welcome-banner{
+
+    padding:25px;
+
+}
+
+.welcome-banner h2{
+
+    font-size:28px;
+
+}
+
+.topbar .right{
+
+    gap:10px;
+
+}
+
+.profile-img{
+
+    width:35px;
+
+    height:35px;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+}
+
+}
+
+/* ==========================================
+   GLOBAL ANIMATION
+========================================== */
+
+.fade-up{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

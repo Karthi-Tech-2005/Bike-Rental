@@ -1,0 +1,16 @@
+# Java / Maven
+back-end/target/
+back-end/.classpath
+back-end/.project
+back-end/.settings/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example

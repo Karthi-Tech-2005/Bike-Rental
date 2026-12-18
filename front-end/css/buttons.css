@@ -1,0 +1,73 @@
+/* ==========================================
+   Shared button styles (loaded before each page's own CSS)
+   Page CSS files only keep size/spacing/colour differences.
+========================================== */
+
+/* Pill call-to-action buttons */
+.hero .btn,
+.app-section .btn,
+.cta-section .btn,
+.contact-banner .btn,
+.welcome-banner .btn,
+.offer-banner .btn,
+.action-buttons .btn{
+    border-radius:40px;
+    font-weight:600;
+    transition:.35s;
+}
+
+/* Filter / rent buttons (own radius & colours stay in bikes.css) */
+.filter-box .btn,
+.price-row .btn{
+    font-weight:600;
+    transition:.35s;
+}
+
+.booking-card button{
+    transition:.35s;
+}
+
+/* Lift on hover */
+.hero .btn:hover,
+.app-section .btn:hover,
+.cta-section .btn:hover,
+.contact-banner .btn:hover,
+.welcome-banner .btn:hover,
+.offer-banner .btn:hover,
+.action-buttons .btn:hover,
+.filter-box .btn:hover,
+.price-row .btn:hover,
+.booking-card button:hover{
+    transform:translateY(-4px);
+}
+
+/* Amber glow on hover */
+.cta-section .btn:hover,
+.contact-banner .btn:hover,
+.welcome-banner .btn:hover{
+    box-shadow:0 15px 30px rgba(245,158,11,.35);
+}
+
+/* Accordion buttons (FAQ) */
+.accordion-button{
+    font-weight:600;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+/* Social login buttons */
+.social-login button{
+    flex:1;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.social-login button:hover{
+    transform:translateY(-4px);
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}

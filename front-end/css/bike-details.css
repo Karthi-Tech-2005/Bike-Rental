@@ -1,0 +1,1236 @@
+/* ==========================================
+   RideEase Bike Details
+   bike-details.css - Part 1
+========================================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   CSS VARIABLES
+========================================== */
+
+:root{
+
+    --primary:#2563EB;
+    --secondary:#1D4ED8;
+    --warning:#F59E0B;
+    --success:#22C55E;
+    --danger:#EF4444;
+
+    --dark:#0F172A;
+    --light:#F8FAFC;
+    --white:#FFFFFF;
+    --gray:#64748B;
+    --border:#E2E8F0;
+
+}
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    overflow-x:hidden;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+img{
+
+    display:block;
+    max-width:100%;
+
+}
+
+/* ==========================================
+   NAVBAR
+========================================== */
+
+.navbar{
+
+    background:#111827 !important;
+
+    padding:15px 0;
+
+    transition:.35s;
+
+}
+
+.navbar-brand{
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+.navbar-brand i{
+
+    margin-right:10px;
+
+}
+
+.nav-link{
+
+    color:#CBD5E1 !important;
+
+    font-weight:500;
+
+    margin-left:15px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover,
+
+.nav-link.active{
+
+    color:#FBBF24 !important;
+
+}
+
+/* ==========================================
+   BREADCRUMB
+========================================== */
+
+.breadcrumb-section{
+
+    background:#FFFFFF;
+
+    padding:20px 0;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.breadcrumb{
+
+    margin:0;
+
+}
+
+.breadcrumb-item a{
+
+    color:var(--primary);
+
+}
+
+.breadcrumb-item.active{
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   BIKE DETAILS
+========================================== */
+
+.bike-details{
+
+    padding:60px 0;
+
+}
+
+/* ==========================================
+   MAIN IMAGE
+========================================== */
+
+.main-image{
+
+    background:#FFFFFF;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.main-image img{
+
+    width:100%;
+
+    border-radius:18px;
+
+    transition:.35s;
+
+}
+
+.main-image img:hover{
+
+    transform:scale(1.02);
+
+}
+
+/* ==========================================
+   THUMBNAILS
+========================================== */
+
+.thumbnail-gallery{
+
+    margin-top:25px;
+
+}
+
+.thumbnail{
+
+    width:100%;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    border:3px solid transparent;
+
+    transition:.35s;
+
+}
+
+.thumbnail:hover{
+
+    transform:translateY(-4px);
+
+    border-color:var(--primary);
+
+}
+
+.active-thumb{
+
+    border-color:var(--warning);
+
+}
+
+/* ==========================================
+   IMAGE ANIMATION
+========================================== */
+
+.main-image{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.thumbnail{
+
+    animation:fadeUp .9s ease;
+
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.container{
+
+    position:relative;
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   BIKE INFORMATION
+========================================== */
+
+.bike-info{
+
+    animation:fadeUp .8s ease;
+
+}
+
+.bike-title{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    color:var(--dark);
+
+    margin-bottom:15px;
+
+}
+
+.rating{
+
+    display:flex;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:6px;
+
+    font-size:18px;
+
+}
+
+.rating span{
+
+    color:var(--gray);
+
+    font-size:15px;
+
+    margin-left:10px;
+
+}
+
+.bike-short-description{
+
+    margin:25px 0;
+
+    line-height:1.9;
+
+    color:var(--gray);
+
+    font-size:16px;
+
+}
+
+/* ==========================================
+   PRICE CARD
+========================================== */
+
+.price-card{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#FFFFFF;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin:30px 0;
+
+    box-shadow:0 18px 40px rgba(37,99,235,.25);
+
+}
+
+.price-card h3{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.price-card h3 span{
+
+    font-size:20px;
+
+    font-weight:500;
+
+}
+
+.price-card p{
+
+    margin:0;
+
+    font-size:17px;
+
+}
+
+/* ==========================================
+   ACTION BUTTONS
+========================================== */
+
+.action-buttons{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.action-buttons .btn{
+    padding:14px 28px;
+}
+
+.action-buttons .btn-warning{
+
+    color:#111827;
+
+}
+
+.action-buttons .btn:hover{
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+}
+
+/* ==========================================
+   SPECIFICATIONS
+========================================== */
+
+.specs-list{
+
+    margin-top:20px;
+
+}
+
+.specs-list .col-6{
+
+    background:#FFFFFF;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    border:1px solid var(--border);
+
+    transition:.3s;
+
+}
+
+.specs-list .col-6:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.specs-list strong{
+
+    display:block;
+
+    color:var(--primary);
+
+    margin-bottom:8px;
+
+    font-size:16px;
+
+}
+
+.specs-list p{
+
+    margin:0;
+
+    color:var(--dark);
+
+    font-weight:500;
+
+}
+
+/* ==========================================
+   RENTAL FEATURES
+========================================== */
+
+.feature-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin-top:20px;
+
+}
+
+.feature-list li{
+
+    background:#FFFFFF;
+
+    border:1px solid var(--border);
+
+    border-radius:14px;
+
+    padding:15px 18px;
+
+    margin-bottom:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    transition:.3s;
+
+}
+
+.feature-list li:hover{
+
+    background:#F8FAFC;
+
+    transform:translateX(6px);
+
+}
+
+.feature-list i{
+
+    font-size:18px;
+
+}
+
+/* ==========================================
+   SECTION HEADINGS
+========================================== */
+
+.bike-info h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+    color:var(--dark);
+
+}
+
+/* ==========================================
+   BADGE
+========================================== */
+
+.badge{
+
+    font-size:14px;
+
+    padding:10px 18px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   DIVIDER
+========================================== */
+
+hr{
+
+    border-color:var(--border);
+
+    opacity:1;
+
+}
+
+/* ==========================================
+   BIKE DESCRIPTION
+========================================== */
+
+.bike-description{
+
+    background:var(--white);
+
+    padding:70px 0;
+
+}
+
+.bike-description h3{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+    color:var(--dark);
+
+}
+
+.bike-description p{
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    color:var(--gray);
+
+    text-align:justify;
+
+}
+
+/* ==========================================
+   INFO CARD
+========================================== */
+
+.info-card{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:var(--white);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(37,99,235,.25);
+
+    transition:.3s;
+
+}
+
+.info-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.info-card h4{
+
+    font-size:22px;
+
+    font-weight:600;
+
+    margin-bottom:12px;
+
+}
+
+.info-card p{
+
+    color:#E2E8F0;
+
+    margin-bottom:15px;
+
+}
+
+.info-card hr{
+
+    border-color:rgba(255,255,255,.25);
+
+}
+
+/* ==========================================
+   CUSTOMER REVIEWS
+========================================== */
+
+.reviews{
+
+    background:#F8FAFC;
+
+}
+
+.review-card{
+
+    background:var(--white);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.review-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.review-header{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-bottom:20px;
+
+}
+
+.review-header img{
+
+    width:70px;
+
+    height:70px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:4px solid var(--primary);
+
+}
+
+.review-header h5{
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+}
+
+.review-card p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+    margin-bottom:0;
+
+}
+
+/* ==========================================
+   FAQ
+========================================== */
+
+.faq{
+
+    background:var(--white);
+
+}
+
+.accordion-item{
+
+    border:none;
+
+    border-radius:15px !important;
+
+    overflow:hidden;
+
+    margin-bottom:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+}
+
+.accordion-button{
+    background:#F8FAFC;
+    padding:20px;
+}
+
+.accordion-button:not(.collapsed){
+
+    background:var(--primary);
+
+    color:var(--white);
+
+}
+
+
+.accordion-body{
+
+    line-height:1.8;
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   RENTAL POLICIES
+========================================== */
+
+.policies{
+
+    background:#F8FAFC;
+
+}
+
+.policy-list{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.policy-list li{
+
+    background:var(--white);
+
+    margin-bottom:18px;
+
+    padding:18px 22px;
+
+    border-left:5px solid var(--success);
+
+    border-radius:12px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.05);
+
+    transition:.3s;
+
+}
+
+.policy-list li:hover{
+
+    transform:translateX(8px);
+
+}
+
+/* ==========================================
+   COMMON SECTION TITLES
+========================================== */
+
+.bike-description h3,
+.reviews h3,
+.faq h3,
+.policies h3{
+
+    font-size:32px;
+
+    font-weight:700;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================
+   ANIMATION
+========================================== */
+
+.review-card,
+.info-card,
+.policy-list li{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ==========================================
+   SIMILAR BIKES
+========================================== */
+
+.similar-bikes{
+
+    background:#FFFFFF;
+
+    padding:70px 0;
+
+}
+
+.similar-bikes h2{
+
+    font-size:36px;
+
+    font-weight:700;
+
+    color:var(--dark);
+
+    margin-bottom:15px;
+
+}
+
+.bike-card{
+
+    background:#FFFFFF;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.bike-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+
+}
+
+.bike-card img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    transition:.4s;
+
+}
+
+.bike-card:hover img{
+
+    transform:scale(1.05);
+
+}
+
+.bike-card-body{
+
+    padding:25px;
+
+}
+
+.bike-card-body h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    margin-bottom:12px;
+
+}
+
+.bike-card-body p{
+
+    color:var(--gray);
+
+    line-height:1.7;
+
+    min-height:55px;
+
+}
+
+.bike-card-body h5{
+
+    color:var(--primary);
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin:20px 0;
+
+}
+
+.bike-card-body h5 span{
+
+    font-size:16px;
+
+    color:var(--gray);
+
+    font-weight:500;
+
+}
+
+.bike-card .btn{
+
+    border-radius:40px;
+
+    padding:12px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   CALL TO ACTION
+========================================== */
+
+.cta-section{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#FFFFFF;
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+.cta-section h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+}
+
+.cta-section p{
+
+    max-width:700px;
+
+    margin:20px auto;
+
+    color:#E2E8F0;
+
+    line-height:1.8;
+
+}
+
+.cta-section .btn{
+    padding:15px 40px;
+    font-size:18px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer{
+
+    background:#111827;
+
+    color:#CBD5E1;
+
+}
+
+.footer h4,
+.footer h5{
+
+    color:#FFFFFF;
+
+    font-weight:700;
+
+}
+
+.footer p{
+
+    line-height:1.8;
+
+}
+
+.footer ul{
+
+    padding-left:0;
+
+    list-style:none;
+
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    color:#CBD5E1;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:#FBBF24;
+
+    padding-left:6px;
+
+}
+
+.footer i{
+
+    color:#FBBF24;
+
+    margin-right:10px;
+
+}
+
+.footer hr{
+
+    border-color:#374151;
+
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width:992px){
+
+    .bike-title{
+
+        font-size:34px;
+
+    }
+
+    .price-card h3{
+
+        font-size:34px;
+
+    }
+
+    .cta-section h2{
+
+        font-size:34px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    .action-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .action-buttons .btn{
+
+        width:100%;
+
+    }
+
+    .review-header{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+    .bike-card img{
+
+        height:220px;
+
+    }
+
+}
+
+@media (max-width:576px){
+
+    .bike-title{
+
+        font-size:28px;
+
+    }
+
+    .similar-bikes h2,
+
+    .bike-description h3,
+
+    .reviews h3,
+
+    .faq h3,
+
+    .policies h3{
+
+        font-size:28px;
+
+    }
+
+    .cta-section{
+
+        padding:60px 15px;
+
+    }
+
+    .cta-section h2{
+
+        font-size:28px;
+
+    }
+
+}
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#F1F5F9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--secondary);
+
+}
+
+/* ==========================================
+   TEXT SELECTION
+========================================== */
+
+::selection{
+
+    background:var(--primary);
+
+    color:#FFFFFF;
+
+}
+
+/* ==========================================
+   GLOBAL ANIMATION
+========================================== */
+
+.fade-up{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(35px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

@@ -1,0 +1,1297 @@
+/* ==========================================
+   RideEase Bike Rental
+   bikes.css - Part 1
+========================================== */
+
+/* Google Font */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ==========================================
+   CSS Variables
+========================================== */
+
+:root{
+
+    --primary:#2563EB;
+    --secondary:#1D4ED8;
+    --accent:#F59E0B;
+    --dark:#0F172A;
+    --light:#F8FAFC;
+    --white:#FFFFFF;
+    --gray:#64748B;
+    --border:#E2E8F0;
+
+}
+
+/* ==========================================
+   Reset
+========================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    overflow-x:hidden;
+
+}
+
+img{
+
+    max-width:100%;
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+.section-padding{
+
+    padding:100px 0;
+
+}
+
+/* ==========================================
+   Navbar
+========================================== */
+
+.navbar{
+
+    background:rgba(15,23,42,.85);
+
+    backdrop-filter:blur(12px);
+
+    transition:.35s;
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    color:white !important;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.navbar-brand i{
+
+    color:var(--accent);
+
+    margin-right:8px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    margin-left:20px;
+
+    position:relative;
+
+    font-weight:500;
+
+}
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-5px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--accent);
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after,
+
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+.nav-link:hover{
+
+    color:var(--accent)!important;
+
+}
+
+.login-btn{
+
+    margin-left:25px;
+
+    border-radius:40px;
+
+    padding:10px 28px;
+
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+
+    border:none;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.login-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 12px 25px rgba(245,158,11,.35);
+
+}
+
+/* ==========================================
+   Page Banner
+========================================== */
+
+.page-banner{
+
+    position:relative;
+
+    height:55vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:
+    linear-gradient(rgba(15,23,42,.75),
+    rgba(15,23,42,.75)),
+    url("/images/bikes/royalenfieldclassic350.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.page-banner h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.page-banner p{
+
+    font-size:18px;
+
+    color:#E2E8F0;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.breadcrumb{
+
+    margin-top:25px;
+
+}
+
+.breadcrumb a{
+
+    color:#FBBF24;
+
+}
+
+.breadcrumb-item.active{
+
+    color:white;
+
+}
+
+/* ==========================================
+   Search Filter
+========================================== */
+
+.filter-section{
+
+    margin-top:-60px;
+
+    position:relative;
+
+    z-index:100;
+
+}
+
+.filter-box{
+
+    background:white;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+.filter-box label{
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+    display:block;
+
+}
+
+.filter-box .form-control,
+
+.filter-box .form-select{
+
+    height:55px;
+
+    border-radius:12px;
+
+    border:1px solid var(--border);
+
+}
+
+.filter-box .form-control:focus,
+
+.filter-box .form-select:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:0 0 10px rgba(37,99,235,.2);
+
+}
+
+.filter-box .btn{
+    height:55px;
+    border-radius:12px;
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+    border:none;
+}
+
+.filter-box .btn:hover{
+    box-shadow:0 12px 25px rgba(37,99,235,.3);
+}
+
+/* ==========================================
+   Section Title
+========================================== */
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title span{
+
+    color:var(--accent);
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.section-title h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin:15px 0;
+
+}
+
+.section-title p{
+
+    color:var(--gray);
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   Bike Cards
+========================================== */
+
+.bike-card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.4s ease;
+
+    height:100%;
+
+    position:relative;
+
+}
+
+.bike-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 50px rgba(37,99,235,.18);
+
+}
+
+/* ==========================================
+   Bike Image
+========================================== */
+
+.bike-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    height:240px;
+
+}
+
+.bike-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.bike-card:hover .bike-image img{
+
+    transform:scale(1.08);
+
+}
+
+/* ==========================================
+   Availability Badge
+========================================== */
+
+.bike-status{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+    color:#ffffff;
+
+    z-index:2;
+
+}
+
+.available{
+
+    background:#22C55E;
+
+}
+
+.booked{
+
+    background:#EF4444;
+
+}
+
+/* ==========================================
+   Wishlist Button
+========================================== */
+
+.wishlist-btn{
+
+    position:absolute;
+
+    top:18px;
+
+    right:18px;
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#ffffff;
+
+    color:#EF4444;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    z-index:2;
+
+}
+
+.wishlist-btn:hover{
+
+    background:#EF4444;
+
+    color:#ffffff;
+
+    transform:scale(1.1);
+
+}
+
+/* ==========================================
+   Card Content
+========================================== */
+
+.bike-content{
+
+    padding:25px;
+
+}
+
+.bike-content h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    margin:12px 0 8px;
+
+}
+
+.brand{
+
+    color:#64748B;
+
+    margin-bottom:18px;
+
+}
+
+/* ==========================================
+   Rating
+========================================== */
+
+.rating{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    background:#FEF3C7;
+
+    color:#B45309;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+.rating i{
+
+    color:#F59E0B;
+
+}
+
+/* ==========================================
+   Bike Info
+========================================== */
+
+.bike-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:10px;
+
+    margin:20px 0;
+
+    flex-wrap:wrap;
+
+}
+
+.bike-info span{
+
+    background:#F8FAFC;
+
+    padding:8px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    color:#334155;
+
+    border:1px solid #E2E8F0;
+
+}
+
+.bike-info i{
+
+    color:#2563EB;
+
+    margin-right:6px;
+
+}
+
+/* ==========================================
+   Price Section
+========================================== */
+
+.price-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:25px;
+
+}
+
+.price-row h3{
+
+    color:#2563EB;
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.price-row small{
+
+    font-size:15px;
+
+    color:#64748B;
+
+}
+
+/* ==========================================
+   Rent Button
+========================================== */
+
+.price-row .btn{
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+    border:none;
+    border-radius:30px;
+    padding:10px 24px;
+}
+
+.price-row .btn:hover{
+    box-shadow:0 12px 25px rgba(245,158,11,.35);
+}
+
+/* ==========================================
+   Card Animation
+========================================== */
+
+.bike-card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================
+   Why Rent Section
+========================================== */
+
+.why-rent{
+
+    background:#F8FAFC;
+
+}
+
+.feature-card{
+
+    background:#FFFFFF;
+
+    padding:35px 30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 45px rgba(37,99,235,.18);
+
+}
+
+.feature-card i{
+
+    width:80px;
+
+    height:80px;
+
+    line-height:80px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#FFFFFF;
+
+    font-size:32px;
+
+    margin-bottom:20px;
+
+    transition:.35s;
+
+}
+
+.feature-card:hover i{
+
+    background:linear-gradient(135deg,#F59E0B,#FBBF24);
+
+    color:#111827;
+
+    transform:rotate(360deg);
+
+}
+
+.feature-card h4{
+
+    font-size:24px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.feature-card p{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================
+   Pagination
+========================================== */
+
+.pagination{
+
+    margin-top:20px;
+
+}
+
+.page-link{
+
+    color:#2563EB;
+
+    border:none;
+
+    margin:0 6px;
+
+    padding:12px 18px;
+
+    border-radius:10px;
+
+    font-weight:600;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+
+    transition:.3s;
+
+}
+
+.page-link:hover{
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+}
+
+.page-item.active .page-link{
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+}
+
+/* ==========================================
+   CTA Section
+========================================== */
+
+.cta-section{
+
+    background:linear-gradient(135deg,#2563EB,#1D4ED8);
+
+    color:#FFFFFF;
+
+    padding:80px 0;
+
+}
+
+.cta-section h2{
+
+    font-size:42px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.cta-section p{
+
+    color:#E2E8F0;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+}
+
+.cta-section .btn{
+    border:none;
+    padding:15px 35px;
+}
+
+
+/* ==========================================
+   FAQ
+========================================== */
+
+.faq{
+
+    background:#FFFFFF;
+
+}
+
+.accordion-item{
+
+    border:none;
+
+    margin-bottom:18px;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.accordion-button{
+    padding:20px 25px;
+    background:#FFFFFF;
+}
+
+.accordion-button:not(.collapsed){
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+}
+
+
+.accordion-body{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+    padding:20px 25px;
+
+}
+
+/* ==========================================
+   Animation
+========================================== */
+
+.feature-card,
+.accordion-item,
+.cta-section{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+.footer{
+
+    background:#0F172A;
+
+    color:#FFFFFF;
+
+    padding:80px 0 25px;
+
+}
+
+.footer h3,
+.footer h5{
+
+    font-weight:700;
+
+    margin-bottom:20px;
+
+}
+
+.footer h3 i{
+
+    color:#F59E0B;
+
+    margin-right:8px;
+
+}
+
+.footer p{
+
+    color:#CBD5E1;
+
+    line-height:1.8;
+
+}
+
+.footer ul{
+
+    list-style:none;
+
+    padding:0;
+
+}
+
+.footer ul li{
+
+    margin-bottom:12px;
+
+}
+
+.footer ul li a{
+
+    color:#CBD5E1;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer ul li a:hover{
+
+    color:#F59E0B;
+
+    padding-left:6px;
+
+}
+
+.footer hr{
+
+    border-color:rgba(255,255,255,.12);
+
+    margin:40px 0 25px;
+
+}
+
+/* ==========================================
+   Social Icons
+========================================== */
+
+.social-icons{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.social-icons a{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#1E293B;
+
+    color:#FFFFFF;
+
+    transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+    background:#F59E0B;
+
+    color:#111827;
+
+    transform:translateY(-5px);
+
+}
+
+/* ==========================================
+   Back To Top
+========================================== */
+
+#topBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:55px;
+
+    height:55px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+    cursor:pointer;
+
+    font-size:22px;
+
+    display:none;
+
+    z-index:999;
+
+    transition:.35s;
+
+    box-shadow:0 12px 25px rgba(37,99,235,.35);
+
+}
+
+#topBtn:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-4px);
+
+}
+
+/* ==========================================
+   Responsive Design
+========================================== */
+
+@media(max-width:992px){
+
+.page-banner{
+
+    height:45vh;
+
+}
+
+.page-banner h1{
+
+    font-size:48px;
+
+}
+
+.filter-box{
+
+    margin:0 15px;
+
+}
+
+.cta-section{
+
+    text-align:center;
+
+}
+
+.cta-section .btn{
+
+    margin-top:25px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.section-padding{
+
+    padding:70px 0;
+
+}
+
+.page-banner h1{
+
+    font-size:38px;
+
+}
+
+.page-banner p{
+
+    font-size:16px;
+
+}
+
+.filter-box{
+
+    padding:25px;
+
+}
+
+.bike-info{
+
+    flex-direction:column;
+
+}
+
+.price-row{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+.price-row .btn{
+
+    width:100%;
+
+}
+
+.cta-section h2{
+
+    font-size:32px;
+
+}
+
+.footer{
+
+    text-align:center;
+
+}
+
+.social-icons{
+
+    justify-content:center;
+
+    margin-top:20px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.page-banner{
+
+    height:40vh;
+
+}
+
+.page-banner h1{
+
+    font-size:30px;
+
+}
+
+.section-title h2{
+
+    font-size:30px;
+
+}
+
+.filter-box{
+
+    padding:20px;
+
+}
+
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#E2E8F0;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#2563EB;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#1D4ED8;
+
+}
+
+/* ==========================================
+   Text Selection
+========================================== */
+
+::selection{
+
+    background:#2563EB;
+
+    color:#FFFFFF;
+
+}
+
+/* ==========================================
+   Fade Animation
+========================================== */
+
+.fade-in{
+
+    animation:fadeIn .8s ease;
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+    opacity:0;
+
+    transform:translateY(25px);
+
+}
+
+to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+}

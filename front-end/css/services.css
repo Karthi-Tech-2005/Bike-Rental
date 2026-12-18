@@ -1,0 +1,280 @@
+/* ==========================================
+   Google Font
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   Reset
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fa;
+    color:#333;
+}
+
+/* ==========================================
+   Navbar
+========================================== */
+
+.navbar{
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+}
+
+.navbar-brand i{
+    margin-right:8px;
+}
+
+.nav-link{
+    margin-left:15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+.nav-link:hover,
+.nav-link.active{
+    color:#ffc107 !important;
+}
+
+/* ==========================================
+   Hero Section
+========================================== */
+
+.bg-primary{
+
+    background:linear-gradient(135deg,#0d6efd,#0056d2)!important;
+
+}
+
+.hero,
+section.bg-primary{
+
+    padding:80px 0;
+
+}
+
+.display-4{
+
+    font-weight:700;
+
+}
+
+.lead{
+
+    font-size:20px;
+
+    margin-top:20px;
+
+}
+
+/* ==========================================
+   Cards
+========================================== */
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+
+}
+
+.card-body{
+
+    padding:30px;
+
+}
+
+.card i{
+
+    margin-bottom:20px;
+
+}
+
+.card h4{
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================================
+   Why Choose Us
+========================================== */
+
+.bg-light{
+
+    background:#f1f3f5!important;
+
+}
+
+h2{
+
+    font-weight:700;
+
+    margin-bottom:40px;
+
+}
+
+.fa-wallet,
+.fa-calendar-check,
+.fa-location-dot,
+.fa-star{
+
+    transition:.3s;
+
+}
+
+.fa-wallet:hover,
+.fa-calendar-check:hover,
+.fa-location-dot:hover,
+.fa-star:hover{
+
+    transform:scale(1.2);
+
+}
+
+/* ==========================================
+   Rental Process
+========================================== */
+
+section h1{
+
+    font-size:60px;
+
+    font-weight:700;
+
+}
+
+section h5{
+
+    margin-top:15px;
+
+    font-weight:600;
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+footer{
+
+    margin-top:40px;
+
+}
+
+footer p{
+
+    margin:0;
+
+    font-size:15px;
+
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+.btn{
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media(max-width:992px){
+
+    .display-4{
+
+        font-size:42px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar-brand{
+
+        font-size:24px;
+
+    }
+
+    .display-4{
+
+        font-size:34px;
+
+    }
+
+    .lead{
+
+        font-size:18px;
+
+    }
+
+    .card{
+
+        margin-bottom:25px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .display-4{
+
+        font-size:28px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+    section h1{
+
+        font-size:45px;
+
+    }
+
+}
